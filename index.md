@@ -9,9 +9,9 @@ Laboratory advised by [Prof. Abolfazl Hashemi](https://abolfazlh.github.io).
 
 ## Research Interests
 
-- **Optimization Theory:** Convergence analysis, variance-reduction methods
-- **LLM Training:** Efficient large-scale training, adaptive and spectral optimizers
-- **Reinforcement Learning:** RL-based post-training, LLM alignment
+- **Optimization Theory:** Nonconvex stochastic optimization, lower bounds, and variance reduction
+- **LLM Pretraining:** Adaptive and spectral optimizers for efficient large-scale training
+- **LLM Post-training:** Reinforcement learning and model distillation
 
 ## News
 - **[Oct 2026]** Received the “Main Conference Top Reviewer” award at NeurIPS 2026.
