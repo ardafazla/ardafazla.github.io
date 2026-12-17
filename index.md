@@ -14,6 +14,8 @@ Laboratory advised by [Prof. Abolfazl Hashemi](https://abolfazlh.github.io).
 - **LLM Post-training:** Reinforcement learning and model distillation
 
 ## News
+- **[Dec 2026]** Our papers on lower bounds and proximally anchored SGD under unbounded variance and on Markovian Halpern iteration in Banach spaces are accepted to ICLR 2027.
+
 - **[Oct 2026]** Received the “Main Conference Top Reviewer” award at NeurIPS 2026.
 
 - **[Sep 2026]** Our paper on the convergence of normalized methods under unbounded variance is accepted to NeurIPS 2026.
