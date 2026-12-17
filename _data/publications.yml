@@ -19,6 +19,7 @@ main:
     conference_short: ICLR
     conference: "International Conference on Learning Representations <strong>(ICLR)</strong>, 2027."
     image: ./assets/img/banach26.png
+    notes: Poster
 
   - title: "Lower Bounds and Proximally Anchored SGD for Non-Convex Minimization Under Unbounded Variance"
     authors: "<strong>Arda Fazla</strong>, Ege Can Kaya, Antesh Upadhyay, Abolfazl Hashemi"
@@ -26,6 +27,7 @@ main:
     conference: "International Conference on Learning Representations <strong>(ICLR)</strong>, 2027."
     pdf: https://arxiv.org/abs/2604.16620
     image: ./assets/img/pasta26.png
+    notes: Poster
 
   - title: "Beyond Bounded Variance: Variance-Reduced Normalized Methods for Nonconvex Optimization under Blum-Gladyshev Noise"
     authors: "Antesh Upadhyay, <strong>Arda Fazla</strong>, Abolfazl Hashemi"
