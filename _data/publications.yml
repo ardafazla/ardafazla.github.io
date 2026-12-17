@@ -11,13 +11,14 @@ main:
     authors: "<strong>Arda Fazla</strong>, Antesh Upadhyay, Ege Can Kaya, Mehmet Berk Sahin, Abolfazl Hashemi"
     conference_short: PREPRINT
     conference: Under Review, 2027.
-    pdf: https://arxiv.org/pdf/2610.02355
+    pdf: https://arxiv.org/abs/2610.02355
     image: ./assets/img/abs26.png
 
   - title: "A Banach-Space Theory of Markovian Halpern Iteration for Non-Expansive Maps"
     authors: "Ege Can Kaya, <strong>Arda Fazla</strong>, Mehmet Berk Sahin, Abolfazl Hashemi"
     conference_short: ICLR
     conference: "International Conference on Learning Representations <strong>(ICLR)</strong>, 2027."
+    pdf: https://arxiv.org/abs/2608.15966
     image: ./assets/img/banach26.png
     notes: Poster
 
